@@ -8,7 +8,7 @@
 
 **主打**
 
-- [deck2pptx](https://github.com/zengtianli/deck2pptx)：把 AI 做的网页演示稿转成能改的 PPT，转完自己核对页数和文字，`npx github:zengtianli/deck2pptx 你的稿子.html`
+- [deck2pptx](https://github.com/zengtianli/deck2pptx)：把 AI 做的网页演示稿转成能改的 PPT，转完自己核对页数和文字，`npx deck2pptx 你的稿子.html`
 
 **在维护**
 

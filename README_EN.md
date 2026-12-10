@@ -8,7 +8,7 @@ One question drives most of my work: when an AI says it's done, is it actually d
 
 **Main project**
 
-- [deck2pptx](https://github.com/zengtianli/deck2pptx): turns AI-made HTML slide decks into editable PowerPoint, then checks that every slide and word is there. `npx github:zengtianli/deck2pptx deck.html`
+- [deck2pptx](https://github.com/zengtianli/deck2pptx): turns AI-made HTML slide decks into editable PowerPoint, then checks that every slide and word is there. `npx deck2pptx deck.html`
 
 **Maintaining**
 
