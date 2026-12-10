@@ -6,6 +6,10 @@ I build AI agents. I trained as a water-resources engineer.
 
 One question drives most of my work: when an AI says it's done, is it actually done?
 
+**Main project**
+
+- [deck2pptx](https://github.com/zengtianli/deck2pptx): turns AI-made HTML slide decks into editable PowerPoint, then checks that every slide and word is there. `npx github:zengtianli/deck2pptx deck.html`
+
 **Maintaining**
 
 - [WeChatTweak](https://github.com/zengtianli/WeChatTweak) and [WeChatUnrevoke](https://github.com/zengtianli/WeChatUnrevoke): keep recalled messages in WeChat 4.x on macOS. One is the command-line engine, the other a one-click app: `brew install --cask zengtianli/tap/wechat-unrevoke`
