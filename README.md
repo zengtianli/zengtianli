@@ -1,4 +1,31 @@
-**中文** | [English](README_EN.md)
+**English** · [中文](#曾田力--tianli)
+
+### Tianli Zeng
+
+I build AI agents and macOS apps. I trained as a water resources engineer, and I now work at CATL as a Senior Process Development Engineer.
+
+One question drives most of my work: when an AI says it's done, is it actually done?
+
+[Website](https://tianli.cyou/en) · [Blog](https://blog.tianli.cyou/en) · [AI writing](https://blog-ai.tianli.cyou/en) · [hi@tianli.cyou](mailto:hi@tianli.cyou)
+
+**Main project**
+
+- [deck2pptx](https://github.com/zengtianli/deck2pptx): convert HTML slides, such as a deck made by an AI, into editable PowerPoint. It then checks that every slide and word is there. `npx deck2pptx deck.html`
+
+**Mac apps**
+
+- [Initials](https://github.com/zengtianli/initials): hold ⌘ and press a letter to switch apps
+- [MenuSearch](https://github.com/zengtianli/MenuSearch): search and run any menu command in the current app
+- [KeyScope](https://github.com/zengtianli/KeyScope): find out which app is taking a keyboard shortcut
+- [Sift](https://github.com/zengtianli/sift-app): find any file on your Mac by name
+- [LiteGauge](https://github.com/zengtianli/LiteGauge): CPU, memory and disk in the menu bar
+- [Tempo](https://github.com/zengtianli/tempo-oss): video speed control for Safari
+
+**Also maintained**
+
+- [WeChatTweak](https://github.com/zengtianli/WeChatTweak) and [WeChatUnrevoke](https://github.com/zengtianli/WeChatUnrevoke): keep recalled messages in WeChat 4.x on macOS. One is the command line engine, the other an app with one button.
+
+---
 
 ### 曾田力 · Tianli
 
