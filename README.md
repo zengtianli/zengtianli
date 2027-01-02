@@ -2,7 +2,7 @@
 
 ### Tianli Zeng
 
-I build AI agents and macOS apps. I trained as a water resources engineer, and I now work at CATL as a Senior Process Development Engineer.
+I build AI agents and macOS apps. I trained as a water resources engineer.
 
 One question drives most of my work: when an AI says it's done, is it actually done?
 
